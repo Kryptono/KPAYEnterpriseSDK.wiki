@@ -1,6 +1,3 @@
-KRYPTONO PAYMENT SDK INSTRUCTIONS
-=====
-
 ## Accounts Setup
 
 In order to use our payment SDK system, you will need to have 3 different accounts​ on Kryptono
