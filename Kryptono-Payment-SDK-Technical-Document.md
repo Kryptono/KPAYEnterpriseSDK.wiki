@@ -1,4 +1,7 @@
-## Accounts Setup
+GET STARTED
+=====
+
+## Account Requirement
 
 In order to use our payment SDK system, you will need to have 3 different accounts​ on Kryptono
 Exchange to manage your funds, and monitor your selling and trading activities. Each account will
@@ -13,7 +16,7 @@ native token, or buy your native token with credit card.
 
 3. __Merchant Account__: To manage your Funding Account and Selling Account.
 
-## How to Set Up your Accounts
+## How to Set Up your Account
 Go to [kryptono.exchange](https://kryptono.exchange/) to create both the Funding Account and Selling Account. Please note that the
 registration for these 2 accounts requires corporate documents​ in order to be successfully processed.
 Refer to our [Enterprise Verification Guidelines](https://kryptono.zendesk.com/hc/en-us/articles/360003130032-Verification-document-guidelines-for-enterprise) for more information.
@@ -23,7 +26,7 @@ Once set up, the way that funds will flow between your Funding Account and Selli
 organized as to allow for better tracking of any potential discrepancies, and hence is more precise
 accounting for you
 
-### 1. Funding Account
+### Funding Account
 The Funding Account is the acquisition of users’ payments for your native token collected by
 Kryptono Exchange. Users can choose to top up tokens into their account on your application by
 clicking “Transfer” on SDK application. This amount will then be transferred into your Funding
@@ -44,7 +47,7 @@ Account to be distributed to users on your app at a later time.
 *Figure 1. How the Funding Account Works*
 
 
-### 2. Selling Account
+### Selling Account
 
 This account is where any exchange related activity takes place. In other words, users can exchange
 crypto or credit card for your native tokens available in the Selling Account. Thus, it is important for
@@ -82,143 +85,83 @@ as a payment fee borne by you. This fee is incurred upon each successful payment
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/img-3.png)<br/>
 *Figure 2.2 How the Selling Account Works (Credit Card)*
 
-### 3. Merchant Account
+### Merchant Account
 This is your master account which is used to manage Funding Account and Selling Account. General
 information related to administration activities can be tracked here, including your Balance,
 Transaction History, and your Merchant API Key. Kryptono will generate this account for you​, and
 provide you with the details of this account via email.
 
 
-## How to withdrawal your fund
-
-### 1. Send withdrawal request
-```bash
-curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ3MzQsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJzZXJ2ZXJLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.xaqXvFvAGXh8syOWqUzoCWvUaPd7SqDOjDiTZ-UAc7kd4oWt2rkahDfRxQJjEojnXdb4tNxQJVww4CqxLtI5Lg" -H "Checksum:f7801d43026f319f33671ae3b4097174619736358e39768dba26bd375116967c" --data '{"toAdress":"0x8a08e928564ed17bfe4cb10f1dfa999869acde1f","amount":100,"currencyCode":"GTO","identityId":"identity id here","referenceId":"referenceId here","message":"Message here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/withdraw
-```
-Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`toAdress`|description here|`wallet address`|required|
-|`amount`|description here|`number`|required|
-|`currencyCode`|description here|`string`|required|
-|`identityId`|description here|`string`|required|
-|`referenceId`|description here|`string`|required|
-|`message`|description here|`string`|required|
-
-
-
-
-### 2. Get withdrawal transaction detail by transaction id
-```bash
-curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ3MzQsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJzZXJ2ZXJLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.xaqXvFvAGXh8syOWqUzoCWvUaPd7SqDOjDiTZ-UAc7kd4oWt2rkahDfRxQJjEojnXdb4tNxQJVww4CqxLtI5Lg" -H "Checksum:f7801d43026f319f33671ae3b4097174619736358e39768dba26bd375116967c" --data '{"transactionId":"a85a12ee-3b5a-4dbe-986d-b8e910ea1ebd","identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyid
-```
-
-Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`transactionId`|description here|`string`|required|
-|`identityId`|description here|`string`|required|
-
-
-### 3 .Get withdrawal transaction detail by reference id
-```bash
-
-curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ3MzQsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJzZXJ2ZXJLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.xaqXvFvAGXh8syOWqUzoCWvUaPd7SqDOjDiTZ-UAc7kd4oWt2rkahDfRxQJjEojnXdb4tNxQJVww4CqxLtI5Lg" -H "Checksum:f7801d43026f319f33671ae3b4097174619736358e39768dba26bd375116967c" --data '{"referenceId":"referenceId here","identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyreferenceid
-```
-
-
-Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`referenceId`|description here|`string`|required|
-|`identityId`|description here|`string`|required|
-
-
-
-### 4 .Get withdrawal transactions belong to identity id
-```bash
-curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ3MzQsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJzZXJ2ZXJLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.xaqXvFvAGXh8syOWqUzoCWvUaPd7SqDOjDiTZ-UAc7kd4oWt2rkahDfRxQJjEojnXdb4tNxQJVww4CqxLtI5Lg" -H "Checksum:f7801d43026f319f33671ae3b4097174619736358e39768dba26bd375116967c" --data '{"id":"5b73dd36892faf223732a655","limit":50,"identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyidentityid
-```
-Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`id`|description here|`string`|required|
-|`limit`|description here|`string`|required|
-|`identityId`|description here|`string`|required|
-
-
-### 5 .List with transactions
-```bash
-curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ3MzQsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJzZXJ2ZXJLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.xaqXvFvAGXh8syOWqUzoCWvUaPd7SqDOjDiTZ-UAc7kd4oWt2rkahDfRxQJjEojnXdb4tNxQJVww4CqxLtI5Lg" -H "Checksum:f7801d43026f319f33671ae3b4097174619736358e39768dba26bd375116967c" --data '{"id":"5b73dd36892faf223732a655","limit":50}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/list
-```
-Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`id`|description here|`string`|required|
-|`limit`|description here|`string`|required|
-
+## How to withdraw fund
+Check `Server Integration Guide` section for more detail
 
 
 ------------------
 
-Technical Integration Guide on Client Side
+iOS INTEGRATION GUIDE
 =====
+## Requirement
+Get Client Key, Checksum Key
+  * Merchant site: https://merchant.kryptono.exchange/ 
+  * Login or Register an account to get Client key and Checksum key.
 
-
-# iOS Platform
-
-## How to Integrate Kryptono Payment SDK to your project
-* Drag file KryptonoPaymentSDK.framework to the project.
+## How to Integrate SDK to your project
+* Step 1: Drag file `KryptonoPaymentSDK.framework` to the project.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/ios-sdk.png)
-* Select tab General then add KryptonoPaymentSDK on section Embedded Binaries and Linked Frameworks and Libraries.
-* If your project is written in Objective C, select tab Build Settings, set value to YES for key ‘Always Embed Swift Standard Libraries’
+* Step 2: Select tab `General` then add `KryptonoPaymentSDK` on section `Embedded Binaries and Linked Frameworks and Libraries`.
+* Step 3: If your project is written in `Objective C`, select tab `Build Settings`, set value to `YES` for key `Always Embed Swift Standard Libraries`
+* Step 4: Import following module
 
-## How to Use Kryptono Payment SDK
+  * If your project is written in `Swift`
+  ```swift
+    import KryptonoPaymentSDK
+  ```
+  * If your project is written in `Objective C`
+  ```objc
+    #import <KryptonoPaymentSDK/KryptonoPaymentSDK.h>
+  ```
+* Step 5: MUST call the following class method before calling any other methods on the framework. Otherwise, it will cause failure.
+
+  ```objc
+    + (BOOL)configureWithClientKey:(NSString *)clientKey
+                       checksumKey:(NSString *)checksumKey;
+  ```
+  + Parameters:
+    - `clientKey`: Go to Merchant site to get your client key
+    - `checksumKey`: Go to Merchant site to get your checksum key
+
+* Step 6 (Optional): By default, SDK will be in English. If your application wants to change the language of the `KryptonoPaymentSDK`, call this method.
+
+  ```objc
+    + (KPFError)setDesiredLanguage:(KPFSupportedLocalization)lang;
+  ```
+
+  + Parameters:
+    - `lang`: supported languages. Check enum KPFSupportedLocalization for more detail
 
 
-### Step 1 - Import following module
 
-+ If your project is written in Swift
-```swift
-import KryptonoPaymentSDK
-```
+## How to Use SDK
 
-+ If your project is written in Objective C
+### Top Up Purpose
+* Users can enter an amount they want to top up within SDK.
+
 ```objc
-#import <KryptonoPaymentSDK/KryptonoPaymentSDK.h>
++ (void)launchFromController:(UIViewController * _Nonnull )sourceController
+                userIdentity:(NSString * _Nonnull )userId
+                    delegate:(id<KPFrameworkProtocol>)delegate;
 ```
 
-### Step 2 - Get Client Key, Checksum Key (available on Admin site).
+* Parameters:
+  - `sourceController`: controller that is used to launch sdk
+  - `delegate`: an instance implementing protocol KPFrameworkProtocol to received the payment result.
+  - `userIdentity`: It’s accountId or userId or any name that your platform uses to identify the user.
 
-### Step 3 - MUST call the following class method before calling any other methods on the framework. Otherwise, it will cause failure.
+* Discussion: 
+  - Implement protocol `KPFrameworkProtocol` to receive result of the payment.
 
-```objc
-+ (BOOL)configureWithClientKey:(NSString *)clientKey
-                   checksumKey:(NSString *)checksumKey;
-```
-+ Parameters:
-  - `clientKey`: Go to Admin site to get your client key
-  - `checksumKey`: Go to Admin site to get your checksum key
-
-
-### Step 4: (Optional) By default, SDK will be in English. If your application wants to change the language of the KryptonoPaymentSDK, just call this method.
-
-```objc
-+ (KPFError)setDesiredLanguage:(KPFSupportedLocalization)lang;
-```
-
-+ Parameters:
-  - `lang`: supported languages. Check enum KPFSupportedLocalization for more detail
-
-### Step 5: Launch SDK by calling following one of following class method. 
-
-#### OPTION 1: ALLOW PASSING FIXED AMOUNT TO SDK (FOR PAYMENT PURPOSE)
-+ SDK will take exactly the fixed amount and return to your app
+### Payment Purpose 
+* SDK will take exactly a fixed amount and return to your app. Users are not allowed to enter amounts within, your application MUST pass it to SDK.
 
 ```objc
 + (void)launchFromController:(UIViewController * _Nonnull )sourceController
@@ -226,27 +169,21 @@ import KryptonoPaymentSDK
                     delegate:(id<KPFrameworkProtocol>)delegate
    yourCryptoRequestedAmount:(double)amount;
 ```
-+ Parameters:
+
+* Parameters:
   - `sourceController`: controller that is used to launch sdk
   - `delegate`: an instance implementing protocol KPFrameworkProtocol to receive the payment result.
   - `userIdentity`: It’s accountId or userId or any name that your platform uses to identify the user.
   - `amount`: fixed amount (in YOUR CRYPTO SYMBOL) passed to SDK. It must be greater than zero.
 
-+ Discussion: error code `KPFError_Requested_Amount_Must_Be_Greater_Than_Zero` may be returned if `amount` argument less or equal to zero
+* Discussion: 
+  - Implement protocol `KPFrameworkProtocol` to receive result of the top up.
+  - An error code `KPFError_Requested_Amount_Must_Be_Greater_Than_Zero` may be returned if `amount` argument less or equal to zero. Check enum `KPError` for more detail about errors.
 
-#### OPTION 2: NOT ALLOW PASSING AMOUNT TO SDK (FOR TOPUP PURPOSE)
-+  Users can enter an amount they want to top up
-```objc
-+ (void)launchFromController:(UIViewController * _Nonnull )sourceController
-                userIdentity:(NSString * _Nonnull )userId
-                    delegate:(id<KPFrameworkProtocol>)delegate;
-```
-+ Parameters:
-  - `sourceController`: controller that is used to launch sdk
-  - `delegate`: an instance implementing protocol KPFrameworkProtocol to received the payment result.
-  - `userIdentity`: It’s accountId or userId or any name that your platform uses to identify the user.
 
-### Step 6: Implement KPFrameworkProtocol to receive payment result.
+### Protocol and Enum definition
+
+#### Protocol `KPFrameworkProtocol` 
 
 ```objc
 @protocol KPFrameworkProtocol <NSObject>
@@ -259,132 +196,151 @@ import KryptonoPaymentSDK
 @end
 ```
 
- - Note: Check `KPFError` to get all errors returned from SDK.
-```objc
-enum kpf_error {
-    KPFError_No_Error = 0,
-    
-    //Configuration
-    KPFError_Framework_Not_Configured,
-        
-    KPFError_InvalidClientKey,
-    KPFError_InvalidChecksumKey,
-    KPFError_EnterpriseNotFound,
-    KPFError_WrongClientKeyType,
-    
-    //User
-    kPFError_User_Identity_Is_Null,
-    
-    //Language
-    KPFError_Language_Not_Supported,
+* Discussion: 
+  - `paymentId`: has non-nil value if success.
+  - `error`: `KPFError_No_Error` if success. Otherwise, check error enum `KPFError` to know which error is returned.
 
-    //
-    KPFError_Requested_Amount_Must_Be_Greater_Than_Zero
-};
-typedef enum kpf_error KPFError;
-```
+#### Enum
+* Enum Supported localized languages `KPFSupportedLocalization`
+  ```objc
+  enum kpf_supported_localization {
+      kPFSL_English = 0,
+      kPFSL_ChineseSimplified
+  };
+  typedef enum kpf_supported_localization KPFSupportedLocalization;
+  ```
 
- - Check `KPFSupportedLocalization` to get all supported languages
-```objc
-enum kpf_supported_localization {
-    kPFSL_English = 0,
-    kPFSL_ChineseSimplified
-};
-typedef enum kpf_supported_localization KPFSupportedLocalization;
-```
+* Enum SDK Error `KPFError`
+  * All possible errors returned from SDK
+  ```objc
+  enum kpf_error {
+      KPFError_No_Error = 0,
+      
+      KPFError_Framework_Not_Configured,
+          
+      KPFError_InvalidClientKey,
+      KPFError_InvalidChecksumKey,
+      KPFError_EnterpriseNotFound,
+      KPFError_WrongClientKeyType,
+      
+      kPFError_User_Identity_Is_Null,
+      
+      KPFError_Language_Not_Supported,
 
+      KPFError_Requested_Amount_Must_Be_Greater_Than_Zero
+  };
+  typedef enum kpf_error KPFError;
+  ````
 
-# Android Platform
+------------------
 
-## How to Integrate Kryptono Payment SDK on your project
+ANDROID INTEGRATION GUIDE
+=====
+## Requirement
+Get Client Key, Checksum Key
+  * Merchant site: https://merchant.kryptono.exchange/ 
+  * Login or Register an account to get Client key and Checksum key.
+  
+## How to Integrate SDK to your project
 
-* Add under app gradle => dependencies.
+* Step 1: Add under `app gradle` => `dependencies`.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/android_sdk_1.png)
 
-* Add under root gradle => all projects => repositories.
+  ```java
+  implementation 'kryptono.exchange:kryptono-exchange-sdk:1.0.2'
+  ```
+  
+* Step 2: Add under `root gradle` => `all projects` => `repositories`.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/android_sdk_2.png)
 
-## How to Use Kryptono Payment SDK
-### Step 1: Import packages
+  ```java
+  maven {
+      url "https://dl.bintray.com/thangpm/maven"
+  }
+  ```
 
-```java
-import sdk.kryptono.exchange.kryptonoexchangesdk.model.kryptono.KryptonoSdkData;
-import sdk.kryptono.exchange.kryptonoexchangesdk.model.kryptono.KryptonoSdkSettings;
-import sdk.kryptono.exchange.kryptonoexchangesdk.mvp_module.kryptono.KryptonoExchangeActivity;
-import sdk.kryptono.exchange.kryptonoexchangesdk.mvp_module.kryptono.KryptonoExchangeFragment;
-```
+* Step 3: Import packages
+  ```java
+  import sdk.kryptono.exchange.kryptonoexchangesdk.model.kryptono.KryptonoSdkData;
+  import sdk.kryptono.exchange.kryptonoexchangesdk.model.kryptono.KryptonoSdkSettings;
+  import sdk.kryptono.exchange.kryptonoexchangesdk.mvp_module.kryptono.KryptonoExchangeActivity;
+  import sdk.kryptono.exchange.kryptonoexchangesdk.mvp_module.kryptono.KryptonoExchangeFragment;
+  ```
 
-### Step 2: Get Client Key, Checksum Key (available on Admin site).
-### Step 3: Create one KryptonoSdkSettings instance to hold Client Key, Checksum Key and User Identity and other settings.
-
-```java
-KryptonoSdkSettings sdkSettings = new KryptonoSdkSettings("<YOUR CLIENT KEY>", "<YOUR CHECKSUM KEY>", "USER IDENTITY");
-```
+* Step 4: Create one `KryptonoSdkSettings` instance to hold Client Key, Checksum Key and User Identity and other settings.
+  ```java
+  KryptonoSdkSettings sdkSettings = new KryptonoSdkSettings("<YOUR CLIENT KEY>", "<YOUR CHECKSUM KEY>", "USER IDENTITY");
+  ```
 + Parameters:
-  - `First parameter`: Client key. Go to Dmin site to get your client key.
-  - `Second parameter`: Checksum key. Go to Admin site to get your checksum key
-  - `Third parameter`: It’s accountId or userId or any name that your platform uses to identify the user.
+  - `YOUR CLIENT KEY`: Go to Merchant site to get your client key
+  - `YOUR CHECKSUM KEY`: Go to Merchant site to get your checksum key
+  - `USER IDENTITY`: It’s accountId or userId or any name that your platform uses to identify the user.
 
+* Step 5 (Optional): By default, SDK will be in English. If your application wants to change the language of the SDK, just set desire supported languages by the SDK to the instance of `KryptonoSdkSettings`
 
-### Step 4: (Optional) By default, SDK will be in English. If your application wants to change the language of the SDK, just set desire supported languages by the SDK to the instance of KryptonoSdkSettings
+  ```java
+  sdkSettings.setLanguage(language);
+  ```
 
-```java
-sdkSettings.setLanguage(language);
-```
+  + Parameters:
+    - `language`: supported languages. Check enum `KryptonoSdkSettings.Language` for more detail.
 
-+ Parameters:
-  - `language`: supported languages. Check enum `KryptonoSdkSettings.Language` for more detail.
+## How to Use SDK
 
-### Step 5: Launch SDK by calling following one of following class method. 
+### Top Up Purpose
+* Users can enter an amount they want to top up within SDK.
 
-#### OPTION 1: ALLOW PASSING FIXED AMOUNT TO SDK (FOR PAYMENT PURPOSE)
-* SDK will take exactly the fixed amount and return to your app
+* Open SDK by creating an Intent object, put the created instance of `KryptonoSdkSettings` to the Intent object, and start it.
 
-##### Firstly, set desire amount to the instance of `KryptonoSdkSettings` using following declared  method
+  ```java
+  Intent intent = new Intent(MainActivity.this, KryptonoExchangeActivity.class);
+  intent.putExtra(KryptonoExchangeFragment.ARGUMENT_SDK_SETTINGS, sdkSettings);
+  startActivityForResult(intent, REQUEST_CODE_KRYPTONO_EXCHANGE_SDK);
+  ```
 
-```java
-sdkSettings.setFixedAmount(new BigDecimal(<desire amount>));
-```
+  + Parameters:
+    - `MainActivity`: your activity that is used to start `KryptonoExchangeActivity`.
+    - `REQUEST_CODE_KRYPTONO_EXCHANGE_SDK`: a code is defined by your project. It will be returned on callback `onActivityResult`  to identity request whether is from SDK or not.
 
-Its declaration is
-```java
-public void setFixedAmount(BigDecimal var1) {
-        this.fixedAmount = var1;
-}
-```
+* Discussion: 
+  - Implement callback `onActivityResult` to receive result of the payment.
+
+### Payment Purpose 
+* SDK will take exactly a fixed amount and return to your app. Users are not allowed to enter amounts within, your application MUST pass it to SDK.
+
+* Firstly, set desire amount to the instance of `KryptonoSdkSettings` using following declared  method
+
+  ```java
+  sdkSettings.setFixedAmount(new BigDecimal(<desire amount>));
+  ```
+
+  * Its declaration is
+  ```java
+  public void setFixedAmount(BigDecimal var1) {
+          this.fixedAmount = var1;
+  }
+  ```
 
   + Parameters:
     - `var1`: fixed amount (in YOUR CRYPTO SYMBOL) passed to SDK. It has type BigDecimal and must be greater than zero.
 
-##### Secondly, open SDK by creating an Intent object, put the created instance of `KryptonoSdkSettings` to the Intent object, and start it.
-
-```java
-Intent intent = new Intent(MainActivity.this, KryptonoExchangeActivity.class);
-intent.putExtra(KryptonoExchangeFragment.ARGUMENT_SDK_SETTINGS, sdkSettings);
-startActivityForResult(intent, REQUEST_CODE_KRYPTONO_EXCHANGE_SDK);
-```
-
-  + Parameters:
-    - `MainActivity`: your activity that is used to start `KryptonoExchangeActivity`.
-    - `REQUEST_CODE_KRYPTONO_EXCHANGE_SDK`: a code is defined by your project. It will be returned on callback `onActivityResult`  to identity request whether is from SDK or not.
-
-
-#### OPTION 2: NOT ALLOW PASSING AMOUNT TO SDK (FOR TOPUP PURPOSE)  
-  * Users can enter an amount they want to top up
-
-##### Open SDK by creating an Intent object, put the created instance of `KryptonoSdkSettings` to the Intent object, and start it.
-
-```java
-Intent intent = new Intent(MainActivity.this, KryptonoExchangeActivity.class);
-intent.putExtra(KryptonoExchangeFragment.ARGUMENT_SDK_SETTINGS, sdkSettings);
-startActivityForResult(intent, REQUEST_CODE_KRYPTONO_EXCHANGE_SDK);
-```
+* Secondly, open SDK by creating an Intent object, put the created instance of `KryptonoSdkSettings` to the Intent object, and start it.
+  ```java
+  Intent intent = new Intent(MainActivity.this, KryptonoExchangeActivity.class);
+  intent.putExtra(KryptonoExchangeFragment.ARGUMENT_SDK_SETTINGS, sdkSettings);
+  startActivityForResult(intent, REQUEST_CODE_KRYPTONO_EXCHANGE_SDK);
+  ```
 
   + Parameters:
     - `MainActivity`: your activity that is used to start `KryptonoExchangeActivity`.
     - `REQUEST_CODE_KRYPTONO_EXCHANGE_SDK`: a code is defined by your project. It will be returned on callback `onActivityResult`  to identity request whether is from SDK or not.
 
-### Step 6: Implement callback onActivityResult  to receive result by SDK.
+* Discussion: 
+  - Implement callback `onActivityResult` to receive result of the payment.
+
+
+### Callback and Enum definition
+#### Callback `onActivityResult`
 
 ```java
 @Override
@@ -418,97 +374,169 @@ protected void onActivityResult(int requestCode, int resultCode, @Nullable Inten
 }
 ```
 
+#### Enum 
+* Enum `KryptonoSdkData.ErrorCode`
+  * All possible errors returned from SDK.
+  ```java
+  KRYPTONO_SDK_NO_ERROR_CODE                  
+  KRYPTONO_SDK_SETTINGS_NOT_CONFIGURED
+  KRYPTONO_SDK_INVALID_CLIENT_KEY             
+  KRYPTONO_SDK_INVALID_CHECKSUM_KEY           
+  KRYPTONO_SDK_INVALID_ACCESS_TOKEN           
+  KRYPTONO_SDK_WRONG_CLIENT_KEY_TYPE          
+  KRYPTONO_SDK_ENTERPRISE_ACCOUNT_NOT_FOUND
+  ```
 
-##### Note:
-- Check `KryptonoSdkData.ErrorCode` to get all errors returned from SDK.
 
-```java
-KRYPTONO_SDK_NO_ERROR_CODE                  
-KRYPTONO_SDK_SETTINGS_NOT_CONFIGURED
-KRYPTONO_SDK_INVALID_CLIENT_KEY             
-KRYPTONO_SDK_INVALID_CHECKSUM_KEY           
-KRYPTONO_SDK_INVALID_ACCESS_TOKEN           
-KRYPTONO_SDK_WRONG_CLIENT_KEY_TYPE          
-KRYPTONO_SDK_ENTERPRISE_ACCOUNT_NOT_FOUND
-```
+------------------
 
-
-# HTML5 Platform
-
-## How to Integrate Kryptono Payment SDK to your project
-
-1.  Installing the SDK
-
- * Load this script into your (local/testing) envinroment
-
-```html
-  <script src="https://payment.kryptono.exchange/static/script.test.js"></script>
-```
-
- * For production, please switch to this script
-```html
-  <script src="https://payment.kryptono.exchange/static/script.js"></script>
-```
-
-2.  Init SDK
-  * Call init method to init client key and checksum key after loaded script
-  * Without init client key and checksumKey , SDK can not working correctly
-  * Init Localization with `lang` field, default is English, supported language:
-    - `en` - English
-    - `zh` - Chinese Traditional
+HTML5 INTEGRATION GUIDE
+=====
+## Requirement
+Get Client Key, Checksum Key
+  * Merchant site: https://merchant.kryptono.exchange/ 
+  * Login or Register an account to get Client key and Checksum key.
   
-```html
-<script>
-  KryptonoPaymentSDK.init({
-    clientKey: 'eyJhbGciOiJIUzUxMiJ9.eyJjcmVhdGVkQXQiOjE1MzI0MDI3NjQ4MTgsInN1YiI6IiIsImVudGVycHJpc2VJRCI6IjRlMjU3YjZkLTE3NGEtNDcxMC04NWYxLWUzMjlkMGUwNjBlMyIsInR5cGUiOiJjbGllbnRLZXkiLCJleHAiOjQxMTg1NzY0MDAsImlhdCI6MTUzMjQwMjc2NH0.imm8hYVMRI4NvPnKOssYGGZy2INkfGPky93hPO_vuwl6LS3nEAgXF_gxbCM1JzFB6QzsRu47KawEu0uvjtjV0A',
-    checksumKey: 'VmCwoHo+Zx/rLs0tixQmqizz8hwft5JR3MDkiXBqq2g=',
-    lang: 'en',
+## How to Integrate SDK to your project
+
+* Step 1: Add the following script
+  ```html
+    <script src="https://payment.kryptono.exchange/static/script.js"></script>
+  ```
+* Step 2: Call following init method after loaded script. 
+  ```html
+  <script>
+    KryptonoPaymentSDK.init({
+      clientKey: '<YOUR CLIENT KEY>',
+      checksumKey: '<YOUR CHECKSUM KEY>',
+      lang: 'en',
+    })
+  </script>
+  ```
+  + Parameters:
+    - `clientKey`: Go to Merchant site to get your client key
+    - `checksumKey`: Go to Merchant site to get your checksum key
+    - `lang`: SDK localized languages. Default is English. SDK currently supports these following language codes
+      * `en`: English
+      * `zh`: Simplified Chinese
+  + Discussion: If parameter `lang` is null, empty or other language codes besides supported languages from SDK, English will be default.
+
+
+## How to Use SDK
+
+### Top Up Purpose
+* Users can enter an amount they want to top up within SDK.
+
+  ```javascript
+  KryptonoPaymentSDK.launch
+  ```
+
+  * Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`onPaymentId`|callback when user confirmed an payment|`callback(id): void`|optional|
+  |`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
+
+  * Return
+    - Promise base List Payment 
+
+  * Errors
+    ```json
+    {
+      error: "400501",
+      error_description: "Invalid client Key"
+    }
+    ```
+
+
+    |Error Code | Error Description|
+    |------     | ------------------|
+    |400901     | User closed Window|
+    |400902     | Topup/Payment window already opened|
+    |400903     | userIdGetter is missing or not a callback|
+    |400501     | Invalid client Key|
+    |400503     | Invalid checksum key|
+    |404501     | Enterprise not found|
+    |406501     | Wrong client key type|
+
+
+* Example
+
+  ```javascript
+  KryptonoPaymentSDK.launch({
+    onPaymentId: function(id){
+      /**
+      * This callback will be fired after user confirmed an payment. 
+      * */
+      console.log('on new payment returned %s', id);
+    },
+    userIdGetter: function(){
+      /**
+      * Return your userId here
+      * Or returned Promise base <userId>
+      * */
+      return userId
+    }
   })
-</script>
-```
- * _For production please switch your client key and checksum key into production key_
+    .then(listPaymentId => {
+      /**
+      * listPaymentId returned after user pay and close Topup window
+      */
+      console.log('Transaction ID List returned');
+      for(var i in listPaymentId)
+        console.log(listPaymentId[i])
+    })
+    .catch(error => {
+      /**
+      * Processing Error Here
+      */
+      if(error)
+        alert(error.error_description)
+    })
+    
+  ```
+*Live example: https://codepen.io/kryptono/pen/qyyJde*
 
-## How to Request an Transfer/Payment
+### Payment Purpose
+* SDK will take exactly a fixed amount and return to your app. Users are not allowed to enter amounts within, your application MUST pass it to SDK.
+
+  ```javascript
+  KryptonoPaymentSDK.payment
+  ```
+
+  * Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
+  |`amount`|Amount of requested base currency.|`number`|required|
+
+  * Return
+    - Promise base PaymentId
+
+  * Errors
+    ```json
+    {
+      error: "400501",
+      error_description: "Invalid client Key"
+    }
+    ```
 
 
-### OPTION 1: FOR PAYMENT PURPOSE (PASSING FIXED AMOUNT TO SDK)
-=>  SDK will take exactly the fixed amount and return to your app
-
-#### Method
-`KryptonoPaymentSDK.payment`
-
-#### Params
-
-|Field|Descriptions|Type|Required
-|----------|------------|---------|----------|
-|`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
-|`amount`|Amount of requested base currency.|`number`|required|
-
-#### Return
-  - Promise base PaymentId 
-
-#### Errors
-```json
-{
-  error: "400501",
-  error_description: "Invalid client Key"
-}
-```
+    |Error Code | Error Description|
+    |------     | ------------------|
+    |400901    | User closed Window|
+    |400902     | Topup/Payment window already opened|
+    |400903     | userIdGetter is missing or not a callback|
+    |400904     | invalid or missing Amount|
+    |400501     | Invalid client Key|
+    |400503     | Invalid checksum key|
+    |404501     | Enterprise not found|
+    |406501     | Wrong client key type|
 
 
-|Error Code | Error Description|
-|------     | ------------------|
-|400901    | User closed Window|
-|400902     | Topup/Payment window already opened|
-|400903     | userIdGetter is missing or not a callback|
-|400904     | invalid or missing Amount|
-|400501     | Invalid client Key|
-|400503     | Invalid checksum key|
-|404501     | Enterprise not found|
-|406501     | Wrong client key type|
-
-
-#### Example
+* Example
 
 ```javascript
 KryptonoPaymentSDK.payment({
@@ -530,83 +558,221 @@ KryptonoPaymentSDK.payment({
   })
   
 ```
-*Live example can found here: https://codepen.io/kryptono/pen/djgjoM*
+*Live example: https://codepen.io/kryptono/pen/djgjoM*
 
 
+------------------
+
+SERVER INTEGRATION GUIDE
+=====
+## Requirement
+Get Server Key, Checksum Key
+  * Merchant site: https://merchant.kryptono.exchange/ 
+  * Login or Register an account to get Server key and Checksum key.
+
+## Get Payment Detail Endpoint
+* Endpoint
+`https://xapi.kryptono.exchange/k/papi/v1/enterprise/user-payment-detail`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-Requested-With:XMLHttpRequest" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"paymentId":"0a85a12ee-3b5a-4dbe-986d-b8e910ea1ebd","responseType":"SIMPLE"}' https://xapi.kryptono.exchange/k/papi/v1/enterprise/user-payment-detail
+```
+
+* Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`paymentId`|an unique identifier of a payment|`string`|required|
+  |`responseType`|a string to indicate desire response is full or not. Its value is `SIMPLE` or `FULL`|`string`|optional|
+
+* Response
+  * If `responseType` is `FULL`
+  ```json
+  {
+      "id": "5b61f616892faf688fffd2b0",
+      "paymentId": "c0dcef90-6caf-42a0-97b2-93c1e19032a1",
+      "userIdentityId": "userIDHere",
+      "enterprisePaymentId": "d870511f-d7ea-480a-9e07-71a939e52025",
+      "status": "success",
+      "createdAt": 1533146646231,
+      "amountTo": "70.92198582",
+      "amountFrom": "10",
+      "enterpriseFee": "0",
+      "enterpriseFeeCurrency": "USD",
+      "fromCurrency": "USD",
+      "toCurrency": "GTO",
+      "type": "ccard",
+      "rate": "0.141",
+      "rateAt": 1533146646231,
+      "squarePaymentReceipt": {
+          "process_fee": 0,
+          "idempotency_key": "75d2601e-a018-4996-8241-dd520c33b08a",
+          "square_transaction_id": "ciwHkViIyMoUjg6hAxEISRUHI39vjBbU3CJRB7tXQ7OOUbbKb9SoUIhO",
+          "card_type": "VISA",
+          "error_code": null
+      },
+      "enterprisePaymentDetail": {
+          "id": "5b6bd10b892faf13d07adec8",
+          "paymentId": "d870511f-d7ea-480a-9e07-71a939e52025",
+          "userPaymentId": "c0dcef90-6caf-42a0-97b2-93c1e19032a1",
+          "status": "success",
+          "createdAt": 1533792523461,
+          "amount": "70.92198582",
+          "fee": "0",
+          "currencyCode": "GTO"
+      }
+  }
+  ```
+
+  * Otherwise
+  ```json
+  {
+    "id": "5b61f616892faf688fffd2b0",
+    "paymentId": "c0dcef90-6caf-42a0-97b2-93c1e19032a1",
+    "userIdentityId": "userIDHere",
+    "enterprisePaymentId": "d870511f-d7ea-480a-9e07-71a939e52025",
+    "status": "success",
+    "createdAt": 1533146646231,
+    "amountTo": "70.92198582",
+    "amountFrom": "10",
+    "enterpriseFee": "0",
+    "enterpriseFeeCurrency": "USD",
+    "fromCurrency": "USD",
+    "toCurrency": "GTO",
+    "type": "ccard",
+    "rate": "0.141",
+    "rateAt": 1533146646231,
+    "squarePaymentReceipt": {
+        "process_fee": 0,
+        "idempotency_key": "75d2601e-a018-4996-8241-dd520c33b08a",
+        "square_transaction_id": "ciwHkViIyMoUjg6hAxEISRUHI39vjBbU3CJRB7tXQ7OOUbbKb9SoUIhO",
+        "card_type": "VISA",
+        "error_code": null
+    },
+    "enterprisePaymentDetail": null
+  }
+  ```
+* Error Response:
+  ```json
+  {
+      "error" : "400001",
+      "error_description" : "Error Description"
+  }
+  ```
+
+  |Http Status Code|Error Code|Description|
+  |----------|------------|---------|
+  |`400`|`400501`|Invalid api key|
+  |`400`|`400503`|Invalid checksum|
+  |`404`|`404501`|Enterprise account not found|
+  |`404`|`404502`|Receipt not found|
+  |`406`|`406501`|Key side is not acceptable|
+  |`406`|`406505`|Not allowed to get receipt detail|
+  |`500`|`500000`|Error while processing request|
 
 
-### OPTION 2: FOR TOPUP PURPOSE (USER TO INPUT AMOUNT)
-=> Users can enter an amount they want to top up
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
 
-#### Method
-`KryptonoPaymentSDK.launch`
+## Send Withdrawal Request Endpoint
+* Endpoint
 
-#### Params
+`https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/withdraw`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"toAdress":"0x8a08e928564ed17bfe4cb10f1dfa999869acde1f","amount":100,"currencyCode":"GTO","identityId":"identity id here","referenceId":"referenceId here","message":"Message here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/withdraw
+```
+* Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`toAdress`|an address which will be received crypto from the withdrawn request|`wallet address`|required|
+  |`amount`|an amount of crypto to be withdrawn|`number`|required|
+  |`currencyCode`|the standard code of the crypto currency|`string`|required|
+  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+  |`referenceId`|an identifier generated by your platform to mark with the transaction|`string`|required|
+  |`message`|a customized message|`string`|required|
+
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
+
+## Get Withdrawal Transaction Detail by Transaction Id Endpoint
+* Endpoint
+
+`https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyid`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"transactionId":"a85a12ee-3b5a-4dbe-986d-b8e910ea1ebd","identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyid
+```
+
+* Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`transactionId`|an unique identifier of a transaction|`string`|required|
+  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
+
+## Get Withdrawal Transaction Detail by Reference Id Endpoint
+* Endpoint
+
+`https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyreferenceid`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"referenceId":"referenceId here","identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyreferenceid
+```
+
+* Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`referenceId`|an unique identifier generated by your platform to mark with the transaction|`string`|required|
+  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
+
+## Get Withdrawal Transactions belong to Identity Id Endpoint
+* Endpoint
+
+`https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyidentityid`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"id":"5b73dd36892faf223732a655","limit":50,"identityId":"identity id here"}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyidentityid
+```
+* Params
+
+  |Field|Descriptions|Type|Required
+  |----------|------------|---------|----------|
+  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+  |`id`|the identitifer of last the transaction. It's used for paging purpose|`string`|required|
+  |`limit`|a maximum number of records returned by the api|`string`|required|
+
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
+
+## Get List of Transactions Endpoint
+* Endpoint
+
+`https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/list`
+
+```bash
+curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER KEY>" -H "Checksum:<YOUR CHECKSUM KEY>" --data '{"id":"5b73dd36892faf223732a655","limit":50}' https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/list
+```
+* Params
 
 |Field|Descriptions|Type|Required
 |----------|------------|---------|----------|
-|`onPaymentId`|callback when user confirmed an payment|`callback(id): void`|optional|
-|`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
+|`id`|the identitifer of last the transaction. It's used for paging purpose|`string`|required|
+|`limit`|a maximum number of records returned by the api|`string`|required|
 
-
-
-#### Return
-  - Promise base List Payment 
-
-#### Errors
-```json
-{
-  error: "400501",
-  error_description: "Invalid client Key"
-}
-```
-
-
-|Error Code | Error Description|
-|------     | ------------------|
-|400901     | User closed Window|
-|400902     | Topup/Payment window already opened|
-|400903     | userIdGetter is missing or not a callback|
-|400501     | Invalid client Key|
-|400503     | Invalid checksum key|
-|404501     | Enterprise not found|
-|406501     | Wrong client key type|
-
-
-#### Example
-
-```javascript
-KryptonoPaymentSDK.launch({
-  onPaymentId: function(id){
-    /**
-     * This callback will be fired after user confirmed an payment. 
-     * */
-    console.log('on new payment returned %s', id);
-  },
-  userIdGetter: function(){
-    /**
-     * Return your userId here
-     * Or returned Promise base <userId>
-     * */
-    return userId
-  }
-})
-  .then(listPaymentId => {
-    /**
-     * listPaymentId returned after user pay and close Topup window
-    */
-    console.log('Transaction ID List returned');
-    for(var i in listPaymentId)
-      console.log(listPaymentId[i])
-  })
-  .catch(error => {
-    /**
-     * Processing Error Here
-    */
-    if(error)
-      alert(error.error_description)
-  })
-  
-```
-*Live example can found here: https://codepen.io/kryptono/pen/qyyJde*
-
+* Discussion:
+  - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
+  - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
