@@ -1,100 +1,61 @@
 GET STARTED
 =====
 
-## Account Requirement
+## Features
 
-In order to use our payment SDK system, you will need to have 3 different accounts​ on Kryptono
-Exchange to manage your funds, and monitor your selling and trading activities. Each account will
-allow you to perform different actions as follows:
-1. __Funding Account__: To receive payment from your users when they transfer funds on Kryptono
-Exchange into your account to purchase your native token.
+### Topup
+ With KPAY, your user base can easily make deposits into their balance on your website/ app by choosing either Transfer or Exchange. Payments are made quickly so as to facilitate retention and growth of your sales process, and at the same time, your users’ recharge convenience.
 
 
+### On-chain Wallet management
+KPay offers the complete solution for hassle-free on-chain wallet management across all blockchains, all cryptocurrencies. We let you keep good track on all your funding flows, including transactions and withdrawals. Moreover, we take over the on-chain wallet management for you, so that you will have complete confidence when conducting on-chain token distributions for your events and promotions. 
 
-2. __Selling Account__: To receive payment from your users when they exchange other crypto with your
-native token, or buy your native token with credit card.
+
+## Accounts Requirement
+
+In order to use our KPay SDK system, you will need to have **3 different accounts** on Kryptono Exchange to manage your funds, and monitor your selling and trading activities. Each account will allow you to perform different actions as follows:
+1. __Funding Account__: To receive payment from your users when they transfer funds on Kryptono Exchange into your account to purchase your native token.
+
+2. __Selling Account__: To receive payment from your users when they exchange other crypto with your native token.
 
 3. __Merchant Account__: To manage your Funding Account and Selling Account.
 
 ## How to Set Up your Account
-Go to [kryptono.exchange](https://kryptono.exchange/) to create both the Funding Account and Selling Account. Please note that the
-registration for these 2 accounts requires corporate documents​ in order to be successfully processed.
-Refer to our [Enterprise Verification Guidelines](https://kryptono.zendesk.com/hc/en-us/articles/360003130032-Verification-document-guidelines-for-enterprise) for more information.
+Go to [kryptono.exchange](https://kryptono.exchange/) to create both the Funding Account and Selling Account. Please note that the registration for these 2 accounts requires corporate documents in order to be successfully processed. Refer to our [Enterprise Verification Guidelines](https://kryptono.zendesk.com/hc/en-us/articles/360003130032-Verification-document-guidelines-for-enterprise) for more information.
 
-
-Once set up, the way that funds will flow between your Funding Account and Selling Account are so
-organized as to allow for better tracking of any potential discrepancies, and hence is more precise
-accounting for you
+Once set up, the way that funds will flow between your Funding Account and Selling Account are so organized as to allow for better tracking of any potential discrepancies, and hence is more precise accounting for you.
 
 ### Funding Account
-The Funding Account is the acquisition of users’ payments for your native token collected by
-Kryptono Exchange. Users can choose to top up tokens into their account on your application by
-clicking “Transfer” on SDK application. This amount will then be transferred into your Funding
-Account and as the final step of this process, to their corresponding account on your application.
+The Funding Account is the acquisition of users’ payments for your native token collected by Kryptono Exchange. Users can choose to top up tokens into their account on your application by clicking “Transfer”. This amount will then be transferred into your Funding Account and as the final step of this process, to their corresponding account on your application.
 
-For this transaction type, **5% of a user’s deposited tokens** ​will automatically be deducted from the
-user’s payment as a payment fee borne by you. This fee is incurred upon each successful payment
-made by a user. (For example, if a user transfers 100 SPIKE, our system will automatically deduct 5%
-or 5 SPIKE, and you receive 95 SPIKE in payment.)
+For this transaction type, **1% of a user’s deposited tokens** will automatically be deducted from the user’s payment as a payment fee borne by you. This fee is incurred upon each successful payment made by a user. (For example, if a user transfers 100 tokens, our system will automatically deduct 1% or 1 tokens, and you receive 99 tokens in payment.)
 
-The Funding Account can also facilitate the distribution of users’ tokens on Kryptono Exchange into
-their accounts on your application. It acts as a support to your Selling Account whereby the
-accumulated amount of tokens received in the Selling Account will be transferred into the Funding
-Account to be distributed to users on your app at a later time.
+The Funding Account can also facilitate the distribution of users’ tokens on Kryptono Exchange into their accounts on your application. It acts as a support to your Selling Account whereby the accumulated amount of tokens received in the Selling Account will be transferred into the Funding Account to be distributed to users on your app at a later time.
 
 
-![](https://kpay.kryptono.exchange/static/images/doc/img-1.png)<br/>
+
+![alt text](https://kpay.kryptono.exchange/static/images/doc/how_funding_account_works.png)<br/>
 *Figure 1. How the Funding Account Works*
 
 
 ### Selling Account
 
-This account is where any exchange related activity takes place. In other words, users can exchange
-crypto or credit card for your native tokens available in the Selling Account. Thus, it is important for
-you to have sufficient balance for various coins in this account at all times (see our guide on [how to deposit your crypto](https://kryptono.zendesk.com/hc/en-us/articles/360001785492-How-to-deposit-coin-token-)).
+This account is where any exchange related activity takes place. In other words, users can exchange crypto for your native tokens available in the Selling Account. Thus, it is important for you to have sufficient balance for various coins in this account at all times (see our guide on [how to deposit your crypto](https://kryptono.zendesk.com/hc/en-us/articles/360001785492-How-to-deposit-coin-token-)).
 
 
-There are **two**​ ways a user can purchase your token, as follows:
+A user can purchase your token, as follows:
 
-__Purchase with Crypto__: ​When a user exchanges other crypto for your native token, this amount of
-crypto will be transferred into your Selling Account. At the same time, the Selling Account will
-extract the requisite amount of tokens and place them in the Funding Account (exchange rate is subject
-to market changes). You can then transfer the tokens from your Funding Account to the the user’s
-account on your application.
+__Purchase with Crypto__: ​When a user exchanges other crypto for your native token, this amount of crypto will be transferred into your Selling Account. At the same time, the Selling Account will extract the requisite amount of tokens and place them in the Funding Account (exchange rate is subject to market changes). You can then transfer the tokens from your Funding Account to the the user’s account on your application. 
 
-For this transaction type, **0.1% of a user’s crypto** ​will automatically be deducted from the user’s
-payment as a payment fee borne by you. This fee is incurred upon each successful payment made by a
-user.
+For this transaction type, **0.5% of a user’s crypto** will automatically be deducted from the user’s payment as a payment fee borne by you. This fee is incurred upon each successful payment made by a user.
 
-![alt text](https://kpay.kryptono.exchange/static/images/doc/img-2.png)<br/>
+
+
+![alt text](https://kpay.kryptono.exchange/static/images/doc/how_selling_account_works.png)<br/>
 *Figure 2.1. How the Selling Account Works (Crypto)*
 
-__Purchase with Credit Card__: When a user purchases your native token by credit card, this amount in
-USD will be transferred into your Selling Account. At the same time, the Selling Account will extract
-the requisite amount of tokens and place them in the Funding Account (USDT exchange rate is subject
-to market changes). You can then transfer the tokens from your Funding Account to the user’s account
-on your application.
-
-With this payment method, users are not required to log in to Kryptono Exchange. However, there will
-be a **minimum and maximum purchase limit​** imposed on each transaction, which are USD10 and
-USD250 respectively
-
-For this transaction type, **5% of a user’s USD** ​will automatically be deducted from the user’s payment
-as a payment fee borne by you. This fee is incurred upon each successful payment made by a user.
-
-![alt text](https://kpay.kryptono.exchange/static/images/doc/img-3.png)<br/>
-*Figure 2.2 How the Selling Account Works (Credit Card)*
-
-### Merchant Account
-This is your master account which is used to manage Funding Account and Selling Account. General
-information related to administration activities can be tracked here, including your Balance,
-Transaction History, and your Merchant API Key. Kryptono will generate this account for you​, and
-provide you with the details of this account via email.
-
-
-## How to withdraw fund
-Check `Server Integration Guide` section for more detail
-
+### Admin Account
+This is your master account which is used to manage Funding Account and Selling Account. General information related to administration activities can be tracked here, including your Balance, Transaction History, and your Merchant API Key. **Kryptono will generate this account for you**, and provide you with the details of this account via email.
 
 ------------------
 
@@ -106,19 +67,19 @@ Get Client Key, Checksum Key
   * Login or Register an account to get Client key and Checksum key.
 
 ## How to Integrate SDK to your project
-* Step 1: Drag file `KryptonoPaymentSDK.framework` to the project.
+* Step 1: Drag file `KPayEnterpriseSDK.framework` to the project.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/ios-sdk.png)
-* Step 2: Select tab `General` then add `KryptonoPaymentSDK` on section `Embedded Binaries and Linked Frameworks and Libraries`.
+* Step 2: Select tab `General` then add `KPayEnterpriseSDK` on section `Embedded Binaries and Linked Frameworks and Libraries`.
 * Step 3: If your project is written in `Objective C`, select tab `Build Settings`, set value to `YES` for key `Always Embed Swift Standard Libraries`
 * Step 4: Import following module
 
   * If your project is written in `Swift`
   ```swift
-    import KryptonoPaymentSDK
+    import KPayEnterpriseSDK
   ```
   * If your project is written in `Objective C`
   ```objc
-    #import <KryptonoPaymentSDK/KryptonoPaymentSDK.h>
+    #import <KPayEnterpriseSDK/KPayEnterpriseSDK.h>
   ```
 * Step 5: MUST call the following class method before calling any other methods on the framework. Otherwise, it will cause failure.
 
@@ -130,7 +91,7 @@ Get Client Key, Checksum Key
     - `clientKey`: Go to Merchant site to get your client key
     - `checksumKey`: Go to Merchant site to get your checksum key
 
-* Step 6 (Optional): By default, SDK will be in English. If your application wants to change the language of the `KryptonoPaymentSDK`, call this method.
+* Step 6 (Optional): By default, SDK will be in English. If your application wants to change the language of the `KPayEnterpriseSDK`, call this method.
 
   ```objc
     + (KPFError)setDesiredLanguage:(KPFSupportedLocalization)lang;
@@ -433,10 +394,10 @@ Get Client Key, Checksum Key
 
   * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`onPaymentId`|callback when user confirmed an payment|`callback(id): void`|optional|
-  |`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`onPaymentId`|callback when user confirmed an payment|`callback(id): void`|optional|
+|`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
 
   * Return
     - Promise base List Payment 
@@ -450,15 +411,15 @@ Get Client Key, Checksum Key
     ```
 
 
-    |Error Code | Error Description|
-    |------     | ------------------|
-    |400901     | User closed Window|
-    |400902     | Topup/Payment window already opened|
-    |400903     | userIdGetter is missing or not a callback|
-    |400501     | Invalid client Key|
-    |400503     | Invalid checksum key|
-    |404501     | Enterprise not found|
-    |406501     | Wrong client key type|
+|Error Code | Error Description|
+|------     | ------------------|
+|400901     | User closed Window|
+|400902     | Topup/Payment window already opened|
+|400903     | userIdGetter is missing or not a callback|
+|400501     | Invalid client Key|
+|400503     | Invalid checksum key|
+|404501     | Enterprise not found|
+|406501     | Wrong client key type|
 
 
 * Example
@@ -507,10 +468,10 @@ Get Client Key, Checksum Key
 
   * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
-  |`amount`|Amount of requested base currency.|`number`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`userIdGetter`|callback hook for getting user identity, required for identity user.|`callback() :userId|Promise<userId>`|required|
+|`amount`|Amount of requested base currency.|`number`|required|
 
   * Return
     - Promise base PaymentId
@@ -524,16 +485,16 @@ Get Client Key, Checksum Key
     ```
 
 
-    |Error Code | Error Description|
-    |------     | ------------------|
-    |400901    | User closed Window|
-    |400902     | Topup/Payment window already opened|
-    |400903     | userIdGetter is missing or not a callback|
-    |400904     | invalid or missing Amount|
-    |400501     | Invalid client Key|
-    |400503     | Invalid checksum key|
-    |404501     | Enterprise not found|
-    |406501     | Wrong client key type|
+|Error Code | Error Description|
+|------     | ------------------|
+|400901    | User closed Window|
+|400902     | Topup/Payment window already opened|
+|400903     | userIdGetter is missing or not a callback|
+|400904     | invalid or missing Amount|
+|400501     | Invalid client Key|
+|400503     | Invalid checksum key|
+|404501     | Enterprise not found|
+|406501     | Wrong client key type|
 
 
 * Example
@@ -580,10 +541,10 @@ curl -X POST -H "Content-Type: application/json" -H "X-Requested-With:XMLHttpReq
 
 * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`paymentId`|an unique identifier of a payment|`string`|required|
-  |`responseType`|a string to indicate desire response is full or not. Its value is `SIMPLE` or `FULL`|`string`|optional|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`paymentId`|an unique identifier of a payment|`string`|required|
+|`responseType`|a string to indicate desire response is full or not. Its value is `SIMPLE` or `FULL`|`string`|optional|
 
 * Response
   * If `responseType` is `FULL`
@@ -660,15 +621,15 @@ curl -X POST -H "Content-Type: application/json" -H "X-Requested-With:XMLHttpReq
   }
   ```
 
-  |Http Status Code|Error Code|Description|
-  |----------|------------|---------|
-  |`400`|`400501`|Invalid api key|
-  |`400`|`400503`|Invalid checksum|
-  |`404`|`404501`|Enterprise account not found|
-  |`404`|`404502`|Receipt not found|
-  |`406`|`406501`|Key side is not acceptable|
-  |`406`|`406505`|Not allowed to get receipt detail|
-  |`500`|`500000`|Error while processing request|
+|Http Status Code|Error Code|Description|
+|----------|------------|---------|
+|`400`|`400501`|Invalid api key|
+|`400`|`400503`|Invalid checksum|
+|`404`|`404501`|Enterprise account not found|
+|`404`|`404502`|Receipt not found|
+|`406`|`406501`|Key side is not acceptable|
+|`406`|`406505`|Not allowed to get receipt detail|
+|`500`|`500000`|Error while processing request|
 
 
 * Discussion:
@@ -685,14 +646,14 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
 ```
 * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`toAdress`|an address which will be received crypto from the withdrawn request|`wallet address`|required|
-  |`amount`|an amount of crypto to be withdrawn|`number`|required|
-  |`currencyCode`|the standard code of the crypto currency|`string`|required|
-  |`identityId`|a unique identifier of a user on your platform|`string`|required|
-  |`referenceId`|an identifier generated by your platform to mark with the transaction|`string`|required|
-  |`message`|a customized message|`string`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`toAdress`|an address which will be received crypto from the withdrawn request|`wallet address`|required|
+|`amount`|an amount of crypto to be withdrawn|`number`|required|
+|`currencyCode`|the standard code of the crypto currency|`string`|required|
+|`identityId`|a unique identifier of a user on your platform|`string`|required|
+|`referenceId`|an identifier generated by your platform to mark with the transaction|`string`|required|
+|`message`|a customized message|`string`|required|
 
 * Discussion:
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
@@ -709,10 +670,10 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
 
 * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`transactionId`|an unique identifier of a transaction|`string`|required|
-  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`transactionId`|an unique identifier of a transaction|`string`|required|
+|`identityId`|a unique identifier of a user on your platform|`string`|required|
 
 * Discussion:
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
@@ -729,10 +690,10 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
 
 * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`referenceId`|an unique identifier generated by your platform to mark with the transaction|`string`|required|
-  |`identityId`|a unique identifier of a user on your platform|`string`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`referenceId`|an unique identifier generated by your platform to mark with the transaction|`string`|required|
+|`identityId`|a unique identifier of a user on your platform|`string`|required|
 
 * Discussion:
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
@@ -748,11 +709,11 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
 ```
 * Params
 
-  |Field|Descriptions|Type|Required
-  |----------|------------|---------|----------|
-  |`identityId`|a unique identifier of a user on your platform|`string`|required|
-  |`id`|the identitifer of last the transaction. It's used for paging purpose|`string`|required|
-  |`limit`|a maximum number of records returned by the api|`string`|required|
+|Field|Descriptions|Type|Required
+|----------|------------|---------|----------|
+|`identityId`|a unique identifier of a user on your platform|`string`|required|
+|`id`|the identitifer of last the transaction. It's used for paging purpose|`string`|required|
+|`limit`|a maximum number of records returned by the api|`string`|required|
 
 * Discussion:
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
