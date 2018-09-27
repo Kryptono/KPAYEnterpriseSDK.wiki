@@ -53,7 +53,7 @@ For this transaction type, **0.5% of a user’s crypto** will automatically be d
 *Figure 2.1. How the Selling Account Works (Crypto)*
 
 ### Admin Account
-This is your master account which is used to manage Funding Account and Selling Account. General information related to administration activities can be tracked here, including your Balance, Transaction History, and your Merchant API Key. **Kryptono will generate this account for you**, and provide you with the details of this account via email.
+This is your master account which is used to manage Funding Account and Selling Account. General information related to administration activities can be tracked here, including your Balance, Transaction History, and your Enterprise API Key. **Kryptono will generate this account for you**, and provide you with the details of this account via email.
 
 ------------------
 
