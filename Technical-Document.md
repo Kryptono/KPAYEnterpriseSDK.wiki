@@ -4,24 +4,23 @@ GET STARTED
 ## Features
 
 ### Topup
- With KPAY, your user base can easily make deposits into their balance on your website/ app by choosing either Transfer or Exchange. Payments are made quickly so as to facilitate retention and growth of your sales process, and at the same time, your users’ recharge convenience.
+ With KPAY, your user base can easily make deposits to top up their balance on your website/app by choosing to either Transfer or Exchange. Payments are made quickly so as to facilitate retention and growth of your sales process,  while at the same time maintaining convenience for your users.
 
-
-### On-chain Wallet management
-KPay offers the complete solution for hassle-free on-chain wallet management across all blockchains, all cryptocurrencies. We let you keep good track on all your funding flows, including transactions and withdrawals. Moreover, we take over the on-chain wallet management for you, so that you will have complete confidence when conducting on-chain token distributions for your events and promotions. 
+### On-Chain Wallet Management
+KPAY offers the complete solution for hassle-free on-chain wallet management across all blockchains, and all cryptocurrencies. We let you keep good track on all your funding flows, including transactions and withdrawals. Moreover, we take over the on-chain wallet management for you, so you can have complete confidence conducting on-chain token distributions for your events and promotions.  
 
 
 ## Accounts Requirement
 
-In order to use our KPay SDK system, you will need to have **3 different accounts** on Kryptono Exchange to manage your funds, and monitor your selling and trading activities. Each account will allow you to perform different actions as follows:
+In order to use our KPAY SDK system, you will need to have **3 different accounts** on Kryptono Exchange to manage your funds, and monitor your selling and trading activities. Each account will allow you to perform different actions as follows:
 1. __Funding Account__: To receive payment from your users when they transfer funds on Kryptono Exchange into your account to purchase your native token.
 
 2. __Selling Account__: To receive payment from your users when they exchange other crypto with your native token.
 
 3. __Merchant Account__: To manage your Funding Account and Selling Account.
 
-## How to Set Up your Account
-Go to [kryptono.exchange](https://kryptono.exchange/) to create both the Funding Account and Selling Account. Please note that the registration for these 2 accounts requires corporate documents in order to be successfully processed. Refer to our [Enterprise Verification Guidelines](https://kryptono.zendesk.com/hc/en-us/articles/360003130032-Verification-document-guidelines-for-enterprise) for more information.
+## How To Set Up Your Account
+Go to [kryptono.exchange](https://kryptono.exchange/) to create both the Funding Account and Selling Account. Please note that the registration for these 2 accounts requires **corporate documents** in order to be successfully processed. Refer to our [Enterprise Verification Guidelines](https://kryptono.zendesk.com/hc/en-us/articles/360003130032-Verification-document-guidelines-for-enterprise) for more information.
 
 Once set up, the way that funds will flow between your Funding Account and Selling Account are so organized as to allow for better tracking of any potential discrepancies, and hence is more precise accounting for you.
 
@@ -31,7 +30,6 @@ The Funding Account is the acquisition of users’ payments for your native toke
 For this transaction type, **1% of a user’s deposited tokens** will automatically be deducted from the user’s payment as a payment fee borne by you. This fee is incurred upon each successful payment made by a user. (For example, if a user transfers 100 tokens, our system will automatically deduct 1% or 1 tokens, and you receive 99 tokens in payment.)
 
 The Funding Account can also facilitate the distribution of users’ tokens on Kryptono Exchange into their accounts on your application. It acts as a support to your Selling Account whereby the accumulated amount of tokens received in the Selling Account will be transferred into the Funding Account to be distributed to users on your app at a later time.
-
 
 
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/how_funding_account_works.png)<br/>
@@ -66,20 +64,20 @@ Get Client Key, Checksum Key
   * Merchant site: https://merchant.kryptono.exchange/ 
   * Login or Register an account to get Client key and Checksum key.
 
-## How to Integrate SDK to your project
-* Step 1: Drag file `KPayEnterpriseSDK.framework` to the project.
+## How To Integrate SDK To Your Project
+* Step 1: Drag file `KPAYEnterprise.framework` to the project.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/ios-sdk.png)
-* Step 2: Select tab `General` then add `KPayEnterpriseSDK` on section `Embedded Binaries and Linked Frameworks and Libraries`.
+* Step 2: Select tab `General` then add `KPAYEnterprise` on section `Embedded Binaries and Linked Frameworks and Libraries`.
 * Step 3: If your project is written in `Objective C`, select tab `Build Settings`, set value to `YES` for key `Always Embed Swift Standard Libraries`
 * Step 4: Import following module
 
   * If your project is written in `Swift`
   ```swift
-    import KPayEnterpriseSDK
+    import KPAYEnterprise
   ```
   * If your project is written in `Objective C`
   ```objc
-    #import <KPayEnterpriseSDK/KPayEnterpriseSDK.h>
+    #import <KPAYEnterprise/KPAYEnterprise.h>
   ```
 * Step 5: MUST call the following class method before calling any other methods on the framework. Otherwise, it will cause failure.
 
@@ -91,7 +89,7 @@ Get Client Key, Checksum Key
     - `clientKey`: Go to Merchant site to get your client key
     - `checksumKey`: Go to Merchant site to get your checksum key
 
-* Step 6 (Optional): By default, SDK will be in English. If your application wants to change the language of the `KPayEnterpriseSDK`, call this method.
+* Step 6 (Optional): By default, SDK will be in English. If your application wants to change the language of the `KPAYEnterprise`, call this method.
 
   ```objc
     + (KPFError)setDesiredLanguage:(KPFSupportedLocalization)lang;
@@ -102,7 +100,7 @@ Get Client Key, Checksum Key
 
 
 
-## How to Use SDK
+## How To Use SDK
 
 ### Top Up Purpose
 * Users can enter an amount they want to top up within SDK.
@@ -142,7 +140,7 @@ Get Client Key, Checksum Key
   - An error code `KPFError_Requested_Amount_Must_Be_Greater_Than_Zero` may be returned if `amount` argument less or equal to zero. Check enum `KPError` for more detail about errors.
 
 
-### Protocol and Enum definition
+### Protocol And Enum Definition
 
 #### Protocol `KPFrameworkProtocol` 
 
@@ -202,7 +200,7 @@ Get Client Key, Checksum Key
   * Merchant site: https://merchant.kryptono.exchange/ 
   * Login or Register an account to get Client key and Checksum key.
   
-## How to Integrate SDK to your project
+## How To Integrate SDK To Your Project
 
 * Step 1: Add under `app gradle` => `dependencies`.
 ![alt text](https://kpay.kryptono.exchange/static/images/doc/android_sdk_1.png)
@@ -246,7 +244,7 @@ Get Client Key, Checksum Key
   + Parameters:
     - `language`: supported languages. Check enum `KryptonoSdkSettings.Language` for more detail.
 
-## How to Use SDK
+## How To Use SDK
 
 ### Top Up Purpose
 * Users can enter an amount they want to top up within SDK.
@@ -300,7 +298,7 @@ Get Client Key, Checksum Key
   - Implement callback `onActivityResult` to receive result of the payment.
 
 
-### Callback and Enum definition
+### Callback And Enum Definition
 #### Callback `onActivityResult`
 
 ```java
@@ -358,7 +356,7 @@ Get Client Key, Checksum Key
   * Merchant site: https://merchant.kryptono.exchange/ 
   * Login or Register an account to get Client key and Checksum key.
   
-## How to Integrate SDK to your project
+## How To Integrate SDK To Your Project
 
 * Step 1: Add the following script
   ```html
@@ -367,7 +365,7 @@ Get Client Key, Checksum Key
 * Step 2: Call following init method after loaded script. 
   ```html
   <script>
-    KryptonoPaymentSDK.init({
+    KryptonoEnterpriseSDK.init({
       clientKey: '<YOUR CLIENT KEY>',
       checksumKey: '<YOUR CHECKSUM KEY>',
       lang: 'en',
@@ -383,13 +381,13 @@ Get Client Key, Checksum Key
   + Discussion: If parameter `lang` is null, empty or other language codes besides supported languages from SDK, English will be default.
 
 
-## How to Use SDK
+## How To Use SDK
 
 ### Top Up Purpose
 * Users can enter an amount they want to top up within SDK.
 
   ```javascript
-  KryptonoPaymentSDK.launch
+  KryptonoEnterpriseSDK.launch
   ```
 
   * Params
@@ -425,7 +423,7 @@ Get Client Key, Checksum Key
 * Example
 
   ```javascript
-  KryptonoPaymentSDK.launch({
+  KryptonoEnterpriseSDK.launch({
     onPaymentId: function(id){
       /**
       * This callback will be fired after user confirmed an payment. 
@@ -463,7 +461,7 @@ Get Client Key, Checksum Key
 * SDK will take exactly a fixed amount and return to your app. Users are not allowed to enter amounts within, your application MUST pass it to SDK.
 
   ```javascript
-  KryptonoPaymentSDK.payment
+  KryptonoEnterpriseSDK.payment
   ```
 
   * Params
@@ -500,7 +498,7 @@ Get Client Key, Checksum Key
 * Example
 
 ```javascript
-KryptonoPaymentSDK.payment({
+KryptonoEnterpriseSDK.payment({
   userIdGetter: function(){
     /**
      * Return your userId here
@@ -659,7 +657,7 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
   - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
 
-## Get Withdrawal Transaction Detail by Transaction Id Endpoint
+## Get Withdrawal Transaction Detail By Transaction Id Endpoint
 * Endpoint
 
 `https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyid`
@@ -679,7 +677,7 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
   - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
 
-## Get Withdrawal Transaction Detail by Reference Id Endpoint
+## Get Withdrawal Transaction Detail By Reference Id Endpoint
 * Endpoint
 
 `https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyreferenceid`
@@ -699,7 +697,7 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
   - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
 
-## Get Withdrawal Transactions belong to Identity Id Endpoint
+## Get Withdrawal Transactions Belonging To Identity Id Endpoint
 * Endpoint
 
 `https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/getbyidentityid`
@@ -719,7 +717,7 @@ curl -X POST -H "Content-Type: application/json" -H "X-KRP-APIKEY:<YOUR SERVER K
   - `<YOUR SERVER KEY>`: Go to Merchant site to get your server key
   - `<YOUR CHECKSUM KEY>`: Go to Merchant site to get your checksum key
 
-## Get List of Transactions Endpoint
+## Get List Of Transactions Endpoint
 * Endpoint
 
 `https://xapi.kryptono.exchange/papi/v1/enterprise/withdrawal/transactions/list`
